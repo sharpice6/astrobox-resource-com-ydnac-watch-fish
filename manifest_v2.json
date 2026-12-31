@@ -92,5 +92,14 @@
       "versionCode": 261013
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "Y社游戏助手"
+        }
+      ]
+    }
+  }
 }
